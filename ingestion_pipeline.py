@@ -266,21 +266,25 @@ def main():
     persistent_directory = "db/chroma_db"
 
 
+    print(persistent_directory)
+
+
+
     # --------------------------------------------------------
     # Check whether DB already exists
     # --------------------------------------------------------
 
-    # if os.path.exists(persistent_directory):
+    if os.path.exists(persistent_directory):
 
-    #     print(
-    #         "\nVector store already exists."
-    #     )
+        print(
+            "\nVector store already exists."
+        )
 
-    #     print(
-    #         "No need to re-process documents."
-    #     )
+        print(
+            "No need to re-process documents."
+        )
 
-    #     return
+        return
 
 
     # ========================================================
@@ -331,6 +335,7 @@ def main():
         "stored in ChromaDB and ready for RAG."
     )
 
+
     return vectorstore
 
 
@@ -339,5 +344,7 @@ def main():
 # ============================================================
 
 if __name__ == "__main__":
+
+
 
     main()
